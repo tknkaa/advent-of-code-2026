@@ -1,5 +1,5 @@
 {
-  description = "Advent of Code 2026 (PHP)";
+  description = "Advent of Code 2026";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
